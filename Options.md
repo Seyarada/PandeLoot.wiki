@@ -24,7 +24,9 @@ BossRewardPreset:
 
 ### Delay
 Delays (in ticks) the drop, this is useful to make item drop one by one instead of all at once.
-
+```yml
+- stone{delay=50}
+```
 
 # Player Options
 These options will only execute if there's a player assigned to the reward
@@ -54,6 +56,12 @@ You can use the `/playsound` command to see all possible sounds
 Sends an action bar to the target player
 ```yml
 - stone{actionbar=Hello!}
+```
+
+### ToInventory
+Gives the item directly to the player
+```yml
+- stone{toInventory=true}
 ```
 
 ### Experience
