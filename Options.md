@@ -93,10 +93,15 @@ Prevents the item to be picked up by **all** players. This might look useless at
 ```
 
 ### Explode
-If the drop should look like it's exploding out of the mob. You can use the options ``expHeight`` and ``expOffset`` to adjust the explosion effect
+If the drop should look like it's exploding out of the mob
 ```yml
 - stone{explode=false}
 ```
+
+### ExplodeType
+How the item will explode. The default value is ``Spread``
+* Spread: Any random location, you can use the options ``expHeight`` and ``expOffset`` to adjust this explosion effect
+* Radial: The drops will try to form a circle. You can use ``explosionRadius`` to adjust this explosion effect. Items will only try to form a circle with other items that have the same ``explosionRadius``!
 
 ### Glow
 If the dropped item should glow
