@@ -10,6 +10,11 @@ Note: This uses Bukkit's broadcast not the Essentials/CMI one which means that i
 - stone{broadcast=%player.name% got a super rare drop!}
 ```
 
+### Command
+Executes a command as console
+```yml
+- stone{command=say Hi!}
+```
 ### Parent
 Sets the option of the specified LootTable as the options of the reward, without overriding. This helps to prevent option clutterness and to keep things organized
 ```yml
