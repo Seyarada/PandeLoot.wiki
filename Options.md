@@ -131,6 +131,15 @@ If the dropped item should have a glowing line upwards ( Think of borderlands lo
 - stone{beam=0.4}
 ```
 
+### Hologram
+A hologram that displays above the dropped item, it can be any text which you can separate with ``,`` to create new lines, you can also use the special values:
+* Display: Sets the hologram as the item display name
+* Lore: Sets the holograms as the item lore
+* Full: Sets the holograms as the item display and lore
+```yml
+- mythicmobs:MyCustomItem{hologram=full}
+```
+
 # Conditional Options
 Conditional options add certain requesites to be able to recieve a reward, most of these are only executed when the player has participated in a fight
 ### Chance
@@ -180,4 +189,8 @@ This is designed for advanced drop configurations, with ``skip`` you can skip a 
 - gold_ingot
 - coal
 ```
-
+### Permission
+Checks if the player has a permission
+```yml
+- stone{permission=loot.vip}
+```
