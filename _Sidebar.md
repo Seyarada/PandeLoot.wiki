@@ -17,3 +17,5 @@
 * [Oraxen](https://github.com/Seyarada/PandeLoot/wiki/Compatibility#oraxen)
 
 * [DiscordSRV](https://github.com/Seyarada/PandeLoot/wiki/Compatibility#discordsrv)
+
+[Placeholders](https://github.com/Seyarada/PandeLoot/wiki/Placeholders)
