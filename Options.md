@@ -33,6 +33,12 @@ Delays (in ticks) the drop, this is useful to make item drop one by one instead 
 - stone{delay=50}
 ```
 
+### AsLootTable
+Makes a RewardContainer, LootBags for example, act as LootTables, so in the case of a LootBag, it will drop the contents of that LootBag and not the LootBag item.
+```yml
+- lootbag:Purple{asloottable=true}
+```
+
 # Player Options
 These options will only execute if there's a player assigned to the reward
 
