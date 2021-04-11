@@ -35,6 +35,12 @@ Skills:
 - pandeloot{diamond{color=RAINBOW;message=Hello!}} @Target ~onTimer:15
 ```
 
+#### Using MythicMobs DropTables
+To call a MythicMobs DropTable from PandeLoot you have to use ``droptable`` as reward origin, and internal DropTable name as reward name
+```yml
+- droptable:KingRewards
+```
+
 # MMOItems
 #### Using MMOItems Items
 To call a MMOItems Mobs item from PandeLoot you have to use ``mmoitems`` as reward origin, the MMOItem name as the reward name, and the ``type`` option to specify the type of the item.
