@@ -75,10 +75,22 @@ Gives the item directly to the player
 - stone{toInventory=true}
 ```
 
+### Money
+Gives vault money to the player
+```yml
+- stone{money=100}
+```
+
 ### Experience
 Rewards experience to the player
 ```yml
 - stone{experience=30}
+```
+
+### HoloBroadcast
+Send the player an [holobroadcast](https://www.spigotmc.org/resources/%E2%9C%A8holobroadcast-%E2%9C%A8-impress-your-players.78983/) message
+```yml
+- stone{holobroadcast=Hi!}
 ```
 
 # Item Options
@@ -199,4 +211,10 @@ This is designed for advanced drop configurations, with ``skip`` you can skip a 
 Checks if the player has a permission
 ```yml
 - stone{permission=loot.vip}
+```
+
+### LastHit
+Checks if the player dealt the last blow
+```yml
+- stone{lasthit=true}
 ```
