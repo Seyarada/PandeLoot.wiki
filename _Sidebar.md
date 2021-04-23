@@ -19,4 +19,5 @@
 * [DiscordSRV](https://github.com/Seyarada/PandeLoot/wiki/Compatibility#discordsrv)
 
 [Placeholders](https://github.com/Seyarada/PandeLoot/wiki/Placeholders)
+
 [Syntax](https://github.com/Seyarada/PandeLoot/wiki/Reward-Syntax)
